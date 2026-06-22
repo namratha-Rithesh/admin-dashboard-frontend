@@ -1,0 +1,51 @@
+<h2>Users</h2>
+
+<button mat-raised-button color="primary" routerLink="/users/add">Add User</button>
+
+    
+<!-- Search -->
+<mat-form-field appearance="outline">
+    <mat-label>Search</mat-label>
+    <input #searchInput matInput (keyup) = "applyFilter(searchInput.value)">
+</mat-form-field>
+
+<table mat-table [dataSource]="dataSource" matSort class="mat-elevation-z8">
+<!--"mat-elevation-z8- a specific shadow effect (elevation level 8) to an HTML element -->
+
+<!-- Name -->
+<ng-container matColumnDef="name">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header>Name</th>
+    <td mat-cell *matCellDef="let user">{{user.name}}</td>
+</ng-container>
+
+<!-- Email -->
+<ng-container matColumnDef="email">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header>Email</th>
+    <td mat-cell *matCellDef="let user">{{user.email}}</td>
+</ng-container>
+
+<!-- Role -->
+<ng-container matColumnDef="role">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header>Role</th>
+    <td mat-cell *matCellDef="let user">{{user.role}}</td>
+</ng-container>
+
+<!-- Actions -->
+<ng-container matColumnDef="actions">
+    <th mat-header-cell *matHeaderCellDef>Actions</th>
+    <td mat-cell *matCellDef="let user">
+        <button mat-button color="accent" [routerLink]="['/users/edit', user.id]">Edit</button>
+        <button mat-button color="warn" (click)="deleteUser(user.id)">Delete</button>
+    </td>
+</ng-container>
+
+<tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+<tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+</table>
+
+<!-- Pagination -->
+<mat-paginator
+  [pageSize]="5"
+  [pageSizeOptions]="[5, 10, 20]">
+</mat-paginator>

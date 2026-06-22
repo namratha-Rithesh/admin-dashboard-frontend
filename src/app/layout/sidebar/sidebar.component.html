@@ -1,0 +1,23 @@
+<mat-nav-list>
+    <!-- used to create navigation menus, typically containing <a> elements with mat-list-item attributes for routing. -->
+    <a mat-list-item routerLink="/dashboard">
+        <mat-icon>dashboard</mat-icon>
+        <span>Dashboard</span>
+    </a>
+    <a mat-list-item routerLink="/users" *ngIf="isAdmin">
+        <mat-icon>people</mat-icon>
+        <span>Users</span>
+    </a>
+    <a mat-list-item routerLink="/products">
+        <mat-icon>inventory</mat-icon>
+        <span>Products</span>
+    </a>
+    <a mat-list-item routerLink="/orders">
+        <mat-icon>shopping_cart</mat-icon>
+        <span>Orders</span>
+    </a>
+    <a mat-list-item routerLink="/analytics">
+        <mat-icon>bar_chart</mat-icon>
+        <span>Analytics</span>
+    </a>
+</mat-nav-list>

@@ -1,0 +1,63 @@
+{
+  "stats": {
+    "users": 1250,
+    "orders": 850,
+    "revenue": 25000,
+    "products": 320
+  },
+  "sales": [
+    5000,
+    7000,
+    8000,
+    6000
+  ],
+  "ordersData": [
+    120,
+    190,
+    300,
+    250
+  ],
+  "categories": {
+    "electronics": 300,
+    "clothing": 150,
+    "food": 100
+  },
+  "users": [
+    {
+      "name": "Namratha",
+      "email": "namratha@test.com",
+      "role": "Admin",
+      "id": 1
+    },
+    {
+      "name": "Shaila",
+      "email": "shaila123@gmail.com",
+      "role": "user",
+      "id": 3
+    },
+    {
+      "name": "Santhosh",
+      "email": "santhosh@gmail.com",
+      "role": "user",
+      "id": 4
+    },
+    {
+      "name": "Vivan",
+      "email": "vivan@test.com",
+      "role": "user",
+      "id": 5
+    },
+    {
+      "name": "Riansh",
+      "email": "riansh@gmail.com",
+      "role": "user",
+      "id": 6
+    },
+    {
+      "name": "chirag",
+      "email": "chirag@gmail.com",
+      "role": "user",
+      "id": 7
+    }
+  ]
+}

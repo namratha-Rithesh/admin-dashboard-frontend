@@ -1,0 +1,39 @@
+<div class="dashboard-container">
+
+  <div class="cards">
+  
+      <!-- app-stat-card is used as a custom tag where the whole app-stat-card component html will be rendered in this place
+       It helps in reusability and scalability. -->
+      <app-stat-card
+          title="Users" 
+      [value]="stats?.users"
+      icon="people">
+      </app-stat-card>
+  
+      <app-stat-card 
+      title="Orders" 
+      [value]="stats?.orders" 
+      icon="shopping_cart">
+    </app-stat-card>
+  
+    <app-stat-card 
+      title="Revenue" 
+      [value]="stats?.revenue" 
+      icon="attach_money">
+    </app-stat-card>
+  
+    <app-stat-card 
+      title="Products" 
+      [value]="stats?.products" 
+      icon="inventory">
+    </app-stat-card>
+  </div>
+  
+    <app-sales-chart></app-sales-chart>
+  
+  
+  <div class="charts-grid">
+    <app-orders-chart></app-orders-chart>
+    <app-products-chart></app-products-chart>
+  </div>
+</div>

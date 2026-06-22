@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "users": 1250,
+    "orders": 850,
+    "revenue": 25000,
+    "products": 320
+  },
+  "sales": [
+    5000,
+    7000,
+    8000,
+    7000
+  ],
+  "ordersData": [
+    120,
+    190,
+    400,
+    250
+  ],
+  "categories": {
+    "electronics": 300,
+    "clothing": 150,
+    "food": 100
+  },
+  "users": [
+    {
+      "name": "John",
+      "email": "john@test.com",
+      "role": "user",
+      "id": 1
+    },
+    {
+      "name": "namratha",
+      "email": "nams123@gmail.com",
+      "role": "Admin",
+      "id": 3
+    },
+    {
+      "name": "vivan",
+      "email": "vivan@gmail.com",
+      "role": "user",
+      "id": 4
+    }
+  ]
+}
